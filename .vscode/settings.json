@@ -60,6 +60,10 @@
   "workbench.preferredDarkColorTheme": "2077",
   "synthwave84.brightness": 1,
 
+  "code-runner.executorMap": {
+    "typescript": "npx tsx"
+  },
+
   // ─── Explorer ──────────────────────────────────────────────────────
   "explorer.compactFolders": false,
   "explorer.confirmDragAndDrop": false,
